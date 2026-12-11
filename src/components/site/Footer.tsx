@@ -34,7 +34,7 @@ export function Footer() {
           </ul>
         </nav>
         <p className="border-t border-line pt-6 text-sm text-ink-soft sm:col-span-2">
-          TaalBuddy is a fictional example site for the course Building better websites. Team code: T07-4QXF
+          TaalBuddy is a fictional example site for the course Building better websites. Team code: T13-2X9X
         </p>
       </div>
     </footer>
