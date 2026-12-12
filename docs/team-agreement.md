@@ -42,14 +42,14 @@ first task: reserve a seat at an event.
 
 | Role | Member | Works in a pair with |
 | --- | --- | --- |
-| Releases and repository | TODO: name | TODO: name |
-| Content model and data | TODO: name | TODO: name |
-| The informational task | TODO: name | TODO: name |
-| The transactional task | TODO: name | TODO: name |
-| Design and accessibility | TODO: name | TODO: name |
-| Research and testing | TODO: name | TODO: name |
+| Releases and repository | Lisa | Hirono |
+| Content model and data | Lisa | Hirono |
+| The informational task | Hirono | Lisa|
+| The transactional task | Lisa | Hirono |
+| Design and accessibility | Hirono | Lisa |
+| Research and testing | Hirono | Lisa |
 
-- **How we share the roles:** TODO: "As the course's default for our team size", or how you do it differently, and why
+- **How we share the roles:** We are a team of 2, so the default for 4 to 6 members does not fit. Therefore, we hold three roles each. We work as one pair and help each other with every task.
 
 ## How we communicate
 
@@ -64,10 +64,10 @@ chat.
 
 </td></tr></table>
 
-- **Where we talk:** TODO: a chat, a call, in person
-- **How quickly we answer a teammate:** TODO:
-- **When and how long we meet:** TODO:
-- **Where we write down what we agreed:** TODO:
+- **Where we talk:** We use teams to contact each other and have meetings.
+- **How quickly we answer a teammate:** Within a day
+- **When and how long we meet:** At least 2 times a week, day and time can vary
+- **Where we write down what we agreed:** We write it down in a shared document
 
 ## How we decide
 
@@ -81,10 +81,10 @@ team. If we cannot agree in one meeting, the role holder decides and writes a de
 
 </td></tr></table>
 
-- **What a role holder decides alone:** TODO:
-- **What needs the pair:** TODO:
-- **What needs the whole team:** TODO:
-- **How we settle a disagreement, and when we write a decision record:** TODO:
+- **What a role holder decides alone:** Everything inside the role, but we are only two and work as a pair. Small things can de decided alone but then we always tell the other
+- **What needs the pair:** Changes to the content model and design, to the brief, user tasks step. Just because we are only two we try to decide a lot together, more than if we were more people
+- **What needs the whole team:** The same as the pair, because we are only two
+- **How we settle a disagreement, and when we write a decision record:** If we disagree about something we try to find a compromise that both are happy with, and we document the decision (D5)
 
 ## When a pull request is done
 
@@ -109,7 +109,7 @@ The author of a pull request merges it when all of this is true:
 
 We ask a teammate for a review when the author is not sure of a change.
 
-TODO: keep this list or change it, add your own rules, then delete this line.
+We keep this list! We always try our changes before its merged. For example with the booking, that we try with a full slot so we can see it never accept a booking if the slot is filled
 
 ## The AI note
 
@@ -129,7 +129,7 @@ Every pull request has the section *AI note: what I asked AI, and what I checked
 heading. The note is one or two lines and has two parts: *What I asked AI* and *What I checked*. When
 no AI tool was used, the note says "No AI used".
 
-- **How we check what an AI tool wrote before we use it:** TODO:
+- **How we check what an AI tool wrote before we use it:** We always check the code before we use it and then try it on the preview with made up data. We write in the AI note what we asked and used it for, and also how we checked it
 
 ## When someone stops contributing
 
@@ -145,9 +145,9 @@ and update this agreement.
 
 </td></tr></table>
 
-- **What counts as stopping for us:** TODO: for example no answer for a number of days, or a task left open after its date
-- **What the pair does first:** TODO:
-- **What the whole team does next:** TODO: with a new task and a date
+- **What counts as stopping for us:** Stop answering for a week and stop helping with the tasks
+- **What the pair does first:** We contact the other person
+- **What the whole team does next:** We are only two so there is no one else to share the work with. Therefore, if the other stops answering etc, the other member contacts the professor and tries to continue with the work on their own 
 - **How we record what happened:** We change this agreement when we share the roles or the work again.
 
 ## Agreed by
@@ -164,7 +164,5 @@ member. Update the agreement when a member leaves or joins, or when the roles ch
 
 | Member | Date |
 | --- | --- |
-| TODO: name | TODO: date |
-| TODO: name | TODO: date |
-| TODO: name | TODO: date |
-| TODO: name | TODO: date |
+| Lisa| 11 December 2026 |
+| Hirono | 11 December 2026 |
