@@ -30,10 +30,10 @@ made-up city library. It runs author talks, a reading group and story hours for 
 
 </td></tr></table>
 
-- **The promise:** TODO: [Your service] helps [who] to [do what], so that [what the organisation gets].
-- **Who runs it:** TODO:
-- **What it offers:** TODO:
-- **Real or made up:** TODO:
+- **The promise:** TaalBuddy helps students who want to practice a language to book a one hour session with a student tutor. It also helps tutors to know beforehand if, who, and when someone is comming.
+- **Who runs it:** A made-up student group a Ghent University, but they get some help from the University as well.
+- **What it offers:** Free one hour language sessions online or in person, one-to-one with a student tutor
+- **Real or made up:** Made up
 
 ## Its users
 
@@ -53,17 +53,17 @@ count them at two events.
 
 | Kind of user | What they come to do | What they have when it is done |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| Emma, an exchange student who wants to learn basic Dutch | Find a tutor by language and level, and book a session| A booked session, with date, time and place |
+| A tutor | Sees who booked a session | Knows who is coming, what time and place |
 
 | Comparable site (its address) | Date we looked | One thing we learned from it |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| https://www.tandem.net | 12/12-2026 | We learned how you can incorporate other features to you website or app, that suits the our idea. For example, they have a messaging feature where you cant chat with other people in there language. That is something we would want to add in the feature |
+| https://www.taalcafemundial.gent/ | 12/12-2026| Its similar to our ide, but in a bigger scale with more people. It is also free, but they ask you to register in advance. Group session similar like this is something else we would like to add in the feature, so more students can practice together. |
 
 | What we do not know yet | How and when we will find out |
 | --- | --- |
-| TODO: | TODO: |
+| Whether students prefer sessions online or in person | We ask five students before we build the booking, and ask again in the first usability test (D6  |
 
 ## The two tasks, ranked
 
@@ -88,16 +88,16 @@ tells the library how many people are coming.
 
 </td></tr></table>
 
-1. **Task 1 (the primary task):** TODO: the task, as an action
-   - **Type:** TODO: informational, transactional, application or platform
-   - **Outcome:** TODO: what the user has when it is done
-   - **When it fails:** TODO: what users lose
-2. **Task 2:** TODO: the task, as an action
-   - **Type:** TODO: informational, transactional, application or platform
-   - **Outcome:** TODO: what the user has when it is done
-   - **When it fails:** TODO: what users lose
+1. **Task 1 (the primary task):** Book a language tutoring session
+   - **Type:** Transactional
+   - **Outcome:** The booking is saved for a session that was still free, and the student gets a confirmation with the date, time and place
+   - **When it fails:** The student cant book, and tutors don't know who is coming
+2. **Task 2:** Find the right tutor by language and level
+   - **Type:** Transactional 
+   - **Outcome:** The student knows which tutors teach the language they want, and at what level.
+   - **When it fails:** A student might book the wrong tutor, or give up
 
-**Why task 1 must work first:** TODO: two or three sentences
+**Why task 1 must work first:** Without booking, the service has no sessions at all. A student who cant filter tutors can still read the list. Booking is what tells tutors who is coming
 
 ## Constraints
 
@@ -114,7 +114,7 @@ people, time and budget. If you have nothing to add, write "None".
 - Test data only: made-up names, e-mail addresses and bookings, never real personal data.
 - No payments.
 - Free plans only.
-- TODO: add any other constraint your project has, or write "None".
+- Two team members.
 
 ## Not in this version
 
@@ -131,5 +131,5 @@ events are full more than a week before they take place.
 
 | Left out | Why | We look at it again when |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| Group sessions| One-to-one sessions keep the booking simple and easy to arrange| When tutors cannot meet the demand with one-to-one session. |
+| Chat between learners and tutors | It needs accounts, moderation and safe handling of messages, and the project allows test data only | Several learners or tutors ask for it, and we have time to add accounts |
