@@ -1,5 +1,7 @@
 # Requirements
 
+Members: Lisa & Hirono
+
 What the site must do, written so that someone else can check it. Each requirement expresses a need of
 your users, and has a check that passes or fails on the live site. Add a row per requirement.
 
@@ -44,5 +46,7 @@ is saved.
 
 | Id | Requirement | Serves | Check | Result |
 | --- | --- | --- | --- | --- |
-| R1 | TODO: who can do what, under which condition | TODO: the task or the need behind it | TODO: on the live site, what someone does, and what they must see | TODO: "passed" with the date you checked, or "not yet" with what is missing |
-| R2 | TODO: | TODO: | TODO: | TODO: |
+| R1 | A student can book a session that has a spot open, with a name and an e-mail address, and gets a confirmation that says the booking is saved | Task 1. Students must be able to book a session and get a confirmation that the booking is saved. Tutors need to know if someone is coming and who they are and when. | On the site, go to /sessions an choose a free session and book it with made-up details. The confirmation says that the booking is saved and you can see the booking in /admin | Not yet, its not built yet |
+| R2 | A student cannot book a session if its full | Task 1. A session can never accept more bookings if its already fully booked| Go to /sessions and try to book a spot at a session that is already full. It will not be possible to book that session and you get a message that the session is full. /admin shows no overlapping bookings | Not yet, not built yet |
+| R3 | A student can see which tutors teach a language, and at what level| Task 2. Students need to be able to book the right tutor | On the /tutors site, choose the language you want to learn, and only tutors that teach that language show up, with its level | Not yet, not built|
+| R4 | Every form field has a visible label, and every image has alt text| Everyone can use the service| Inspect the image by right clicking it and pick inspect to view the alt="..." attribute in the HTML  | Not yet. No new pictures have been added|
