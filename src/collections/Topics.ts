@@ -14,5 +14,7 @@ export const Topics: CollectionConfig = {
     { name: 'name', type: 'text', required: true },
     slug,
     { name: 'description', type: 'textarea' },
+   { name: 'clinics', type: 'join', collection: 'clinics', on: 'topics' },
+  
   ],
 }

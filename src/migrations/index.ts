@@ -7,6 +7,7 @@ import * as migration_20261004_222941_members_area from './20261004_222941_membe
 import * as migration_20261212_192651_remove_example from './20261212_192651_remove_example';
 import * as migration_20261228_104017_tutor_language from './20261228_104017_tutor_language';
 import * as migration_20261228_140715_topics from './20261228_140715_topics';
+import * as migration_20261228_150317_tutor_topics from './20261228_150317_tutor_topics';
 
 export const migrations = [
   {
@@ -52,6 +53,11 @@ export const migrations = [
   {
     up: migration_20261228_140715_topics.up,
     down: migration_20261228_140715_topics.down,
-    name: '20261228_140715_topics'
+    name: '20261228_140715_topics',
+  },
+  {
+    up: migration_20261228_150317_tutor_topics.up,
+    down: migration_20261228_150317_tutor_topics.down,
+    name: '20261228_150317_tutor_topics'
   },
 ];
