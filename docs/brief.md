@@ -94,7 +94,7 @@ tells the library how many people are coming.
    - **Outcome:** The booking is saved for a session that was still free, and the student gets a confirmation with the date, time and place
    - **When it fails:** The student cant book, and tutors don't know who is coming
 2. **Task 2:** Find the right tutor by language and level
-   - **Type:** Transactional 
+   - **Type:** Informational 
    - **Outcome:** The student knows which tutors teach the language they want, and at what level.
    - **When it fails:** A student might book the wrong tutor, or give up
 
