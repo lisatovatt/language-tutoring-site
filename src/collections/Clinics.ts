@@ -46,6 +46,11 @@ export const Clinics: CollectionConfig = {
       },
     },
     // Add new clinic fields here, above the time slots list, so they also show above it in /admin.
+ {
+   name: 'language',
+   type: 'text',
+   admin: { description: 'The language the tutor teaches (e.g., English, French).' },
+ },
 
     // The reverse side (a join) of the one-to-many: one clinic has many time slots. The link is stored
     // once, in each time slot's "clinic" field.
