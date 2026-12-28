@@ -136,13 +136,15 @@ export function BookingForm(props: BookingFormProps) {
           <Input id="email" name="email" type="email" autoComplete="email" required defaultValue={values.email} className="scroll-mt-16" {...problem('email')} />
           {errors.email && <FieldError id="email-error">{errors.email}</FieldError>}
         </div>
-              <div className="grid gap-2">
+                   <div className="grid gap-2">
         <label htmlFor="languageLevel">
           Language level <span className="font-normal text-ink-soft">(optional)</span>
         </label>
-        <input id="languageLevel" name="languageLevel" type="text" placeholder="e.g. Beginner, B1, Intermediate" defaultValue={values.languageLevel} aria-invalid={!!errors.languageLevel} aria-describedby={errors.languageLevel ? 'languageLevel-error' : undefined} />
+        <p className="text-sm text-ink-soft">For example, Beginner (A1), Intermediate (B1), or Advanced (C1).</p>
+        <input id="languageLevel" name="languageLevel" type="text" defaultValue={values.languageLevel} aria-invalid={!!errors.languageLevel} aria-describedby={errors.languageLevel ? 'languageLevel-error' : undefined} />
         {errors.languageLevel && <FieldError id="languageLevel-error">{errors.languageLevel}</FieldError>}
       </div>
+
 
 
         <div className="grid gap-2">
