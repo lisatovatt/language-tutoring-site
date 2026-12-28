@@ -53,6 +53,7 @@ export const Clinics: CollectionConfig = {
    type: 'text',
    admin: { description: 'The language the tutor teaches (e.g., English, French).' },
  },
+ { name: 'topics', type: 'relationship', relationTo: 'topics', hasMany: true },
 
     // The reverse side (a join) of the one-to-many: one clinic has many time slots. The link is stored
     // once, in each time slot's "clinic" field.
