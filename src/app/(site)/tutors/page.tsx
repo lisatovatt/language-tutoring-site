@@ -1,4 +1,4 @@
-// The repair clinic's list page, where the menu's "Repair clinic" link goes. It lists every clinic
+// The repair clinic's list page, where the menu's "Tutors" link goes. It lists every clinic
 // with a link to its own page. Until an editor adds a clinic in /admin, it says so honestly and
 // explains what the clinic will be, instead of showing an empty page.
 import type { Metadata } from 'next'
@@ -17,7 +17,7 @@ export const dynamic = 'force-dynamic'
 const CLINIC_IMAGE = 'clinic-tools'
 
 export const metadata: Metadata = {
-  title: 'Repair clinic',
+  title: 'Tutors',
   description: 'Book a time slot at the TaalBuddy repair clinic and bring your bicycle for a check or a repair.',
 }
 
@@ -30,13 +30,13 @@ export default async function ClinicsPage() {
   return (
     <div className="pb-6">
       <PageTitle
-        title="Repair clinic"
+        title="Tutors"
         intro="Bring your bicycle to the clinic for a check or a repair. Book a time slot first, so we are ready for you."
         image={imageFrom(picture)}
       />
       {clinics.length === 0 ? (
         <Notice tone="warning" label="Not open yet" className="max-w-3xl">
-          <p className="font-heading text-xl font-extrabold">The repair clinic opens soon</p>
+          <p className="font-heading text-xl font-extrabold">The tutoring session opens soon</p>
           <p>When it opens, you can book a time slot on this page and bring your bicycle for a check or a repair.</p>
         </Notice>
       ) : (
