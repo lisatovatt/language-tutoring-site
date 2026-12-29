@@ -1,5 +1,5 @@
 # Test report
-
+Hirono
 What you learned by watching people use your site. It is read by whoever decides whether the site can
 go live, and later by whoever improves it.
 
@@ -35,13 +35,13 @@ library. Date of the test: 6 May 2026.
 
 </td></tr></table>
 
-- **Task:** TODO: the exact words you read to the person
-- **Who took part:** TODO: no name; say what they had seen of the site before
-- **Success:** TODO: what counts as success for the task
-- **Version of the site:** TODO:
-- **Device and browser:** TODO:
-- **Place:** TODO:
-- **Date of the test:** TODO: day, month and year
+- **Task:** Find a suitable language tutor and book it
+- **Who took part:** Nobody else was watched ; I did the task myself in a private browser window, reading only what was on the screen.
+- **Success:** The person finds a tutor and completes the booking without help
+- **Version of the site:** The live site
+- **Device and browser:** A laptop with Microsft Edge
+- **Place:** At home
+- **Date of the test:** 28 December 2026
 
 ## What we saw
 
@@ -59,7 +59,7 @@ would ask; we watched one person.
 
 | # | Behaviour (what you saw) | Interpretation (what you think it means) | Uncertainty (what you are not sure of) |
 | --- | --- | --- | --- |
-| 1 | TODO: | TODO: | TODO: |
+| 1 | The user paused at the language level input field and seemed unsure what to write because the example text disappeared as soon as I started typing | Putting example inside a placeholder makes them disappear when typing, which confuses users about the expected format | Whether users familiar with similar booking forms would also hesitate. |
 
 ## What we changed, and the retest
 
@@ -79,10 +79,10 @@ and a child without asking.
 
 </td></tr></table>
 
-- **Finding:** TODO: the number of the finding in the table above
-- **Fixed or not fixed:** TODO: with the reason
-- **What we changed:** TODO:
-- **Pull request:** TODO: its number after a #
+- **Finding:** 1
+- **Fixed or not fixed:** Fixed because the language level field is essential for booking and unclear instructions could lead to wrong inputs.
+- **What we changed:** Moved the language level example out of the placeholder into permanent helper text below the input field.
+- **Pull request:** #10
 
 ## The release check
 
@@ -99,9 +99,9 @@ see, and we fixed it. Decision: release, with one follow-up: a test with a scree
 
 </td></tr></table>
 
-- **Device and browser:** TODO:
-- **What we found with the keyboard only, and at phone width:** TODO:
-- **Our decision:** TODO: release, release with a named follow-up, or hold
+- **Device and browser:** Not run yet
+- **What we found with the keyboard only, and at phone width:** Not run yet
+- **Our decision:** Not run yet
 
 ## Not tested yet
 
@@ -116,4 +116,4 @@ because of it. One or two rows are enough.
 
 | Not tested | What could go wrong because of it |
 | --- | --- |
-| TODO: | TODO: |
+| keyboard only navigation and phonescreen width | layout elements might overlap on small screens  |
